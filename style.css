@@ -67,7 +67,7 @@ a{color:#224c63}
 .mast-inner .library-link{margin-right:auto}
 main{overflow:hidden;background:var(--paper)}
 .editorial{position:relative;isolation:isolate}
-.editorial::before{position:absolute;z-index:-1;inset:0 auto auto 50%;transform:translateX(-50%);width:100vw;height:clamp(46rem,92vw,84rem);content:"";pointer-events:none;background:linear-gradient(to bottom,rgba(245,242,232,.08) 0%,rgba(245,242,232,.12) 48%,var(--paper) 100%),url(images/wallpaper-brewer-1873-faded-2400.jpg) center top / cover no-repeat}
+.editorial::before{position:absolute;z-index:-1;inset:0 auto auto 50%;transform:translateX(-50%);width:100vw;height:clamp(46rem,92vw,84rem);content:"";pointer-events:none;background:linear-gradient(to bottom,rgba(245,242,232,.08) 0%,rgba(245,242,232,.12) 48%,var(--paper) 100%),url(images/christmas-tree-market-loc.jpg) center top / cover no-repeat}
 .contents{background:rgba(245,242,232,.82);padding:.35rem .8rem .5rem}
 .article{background:rgba(245,242,232,.88);border-radius:4px;padding:clamp(.6rem,2vw,1.25rem)}
 .summary,.correction,.sidebar{background:var(--sage);border-left-color:#668190}
@@ -81,7 +81,7 @@ main{overflow:hidden;background:var(--paper)}
 /* Repeat the original Mount Tabor plate through the article, not just at the top. */
 main {
   background-color: #e7eadf;
-  background-image: url(images/wallpaper-brewer-1873-faded-2400.jpg);
+  background-image: url(images/christmas-tree-market-loc.jpg);
   background-position: center top;
   background-repeat: repeat-y;
   background-size: clamp(52rem,100vw,115rem) auto;
@@ -118,7 +118,7 @@ footer .map-credit {padding-top:1rem;}
 
 /* Reading navigation and small-screen data; preserve page art and article opacity. */
 @media screen {
-  main { overflow:clip; background-image:url(images/wallpaper-brewer-1873-faded-2400.jpg); }
+  main { overflow:clip; background-image:url(images/christmas-tree-market-loc.jpg); }
 }
 .summary p,.summary li { max-width:72ch; }
 .contents ul { list-style:none; padding:0; margin:0; }
@@ -187,7 +187,7 @@ footer .map-credit {padding-top:1rem;}
 .summary-figures {
   padding:clamp(1rem,2.4vw,1.6rem); border:1px solid #8299a4; border-radius:3px;
   background:#e7edf0;
-  background-image:linear-gradient(rgba(231,237,240,.88),rgba(231,237,240,.93)),url(images/wallpaper-brewer-1873-faded-2400.jpg);
+  background-image:linear-gradient(rgba(231,237,240,.88),rgba(231,237,240,.93)),url(images/christmas-tree-market-loc.jpg);
   background-position:center; background-size:cover;
   color:#20394a;
 }
@@ -251,3 +251,16 @@ footer .map-credit {padding-top:1rem;}
 .article .photo img,.article .chart img{height:auto}
 .article .sidebar a,.sources-column a{overflow-wrap:anywhere}
 @media(max-width:44rem){.hero h1{font-size:clamp(2rem,8vw,3.1rem)}.hero .event-note{margin-block:1rem}}
+
+/* Christmas edition: same research layout, evergreen, cranberry and winter paper. */
+:root{--paper:#f7f4eb;--ink:#233228;--forest:#203b31;--sage:#e4e9dd;--line:#c6ccbe}
+.hero{background:linear-gradient(92deg,rgba(23,49,38,.96),rgba(28,59,46,.86)),url(images/christmas-tree-market-loc.jpg) center 48%/cover;border-bottom-color:#873747}
+.hero-photo.boxed{background:#2d473c;border-color:#96a693}
+.hero-photo img{width:100%;height:auto;max-height:none}
+.mast-inner .mast-cta,.source-links nav .mast-cta,.button{background:#793442;color:#fff}
+.kicker,.byline,.hero .event-note{color:#f6f3e7}
+.kicker span,.hero .event-note{border-left-color:#ba7581}
+.summary,.correction,.sidebar{border-left-color:#7a3947}
+main,.editorial::before{background-image:none}
+@media screen{main{overflow:clip;background:#f7f4eb}.editorial::before{background:linear-gradient(to bottom,rgba(247,244,235,.87),rgba(247,244,235,.95) 70%,#f7f4eb),url(images/christmas-tree-market-loc.jpg) center 42%/cover no-repeat}.article,.contents-desktop{background:rgba(253,251,246,.82)}}
+@media print{.hero{background:none;color:#111}.hero .event-note{color:#111}}
